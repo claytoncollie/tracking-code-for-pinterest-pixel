@@ -1,5 +1,9 @@
 # Tracking Code For Pinterest Pixel
 
+> [!WARNING]
+> **This plugin is discontinued and no longer maintained.** It gets no updates, security fixes, or support, and it is closed on WordPress.org. This repository is archived and read-only. Please remove the plugin and add your tracking code through a maintained plugin or your theme.
+
+
 Tracking Code For Pinterest Pixel is a simple, lightweight WordPress plugin for inserting your Pinterest Pixel tracking code. The plugin does one thing and one thing only; prints the standard Pinterest Pixel tacking script to the `<head>` of your website. To insert your tag ID, navigate to Settings > General and then scroll to the bottom of the page.
 
 ### Getting Started
